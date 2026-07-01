@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0536/v1
+canonical_location: https://kanripo.org/bkk/KR6j0536/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 北斗七星念誦儀軌
+  identifiers:
+    alt_id:
+    - T21n1305
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1305.xml
+    old_id: T21n1305
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 乙
+  label: 乙
+  source_xml_id: wit2
+- short: 原
+  label: 原
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0536_000.yaml, hash: 'sha256:72f9819a0070b5cafe474fae3dce759361aef8f16b965c215a2e858943309701'}
+  - {seq: 1, filename: KR6j0536_001.yaml, hash: 'sha256:ab30257079a027ec84b6d62b7b01dcd689d6f4404d1827acd0752c766e2b432b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0536_001.markers.yaml, hash: 'sha256:d54893d6fa6a6f5d2ded77409be78bd2f9108888d38b2f8aa7ea03b4830b2b50'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0536_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 523
+  label: 北斗七星念誦儀軌
+  type: juan
+  level: 1
+hash: sha256:bd4fc82f3ead756b696833d1eb0f70ee7473edffcf76c95bc3fd20e37739c669
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
