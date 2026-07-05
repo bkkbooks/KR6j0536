@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0536_000.yaml, hash: 'sha256:72f9819a0070b5cafe474fae3dce759361aef8f16b965c215a2e858943309701'}
-  - {seq: 1, filename: KR6j0536_001.yaml, hash: 'sha256:ab30257079a027ec84b6d62b7b01dcd689d6f4404d1827acd0752c766e2b432b'}
+  - {seq: 1, filename: KR6j0536_001.yaml, hash: 'sha256:795d35895c04c7a6ab1dba4a9648b3edfa80e07ce3e0829e808fbff4c609f0af'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0536_001.markers.yaml, hash: 'sha256:d54893d6fa6a6f5d2ded77409be78bd2f9108888d38b2f8aa7ea03b4830b2b50'}
+  - {seq: 0, role: markers, filename: assets/KR6j0536_000.markers.yaml, hash: 'sha256:0bfff38ec95c112250ac0a57565870ed95ba5ecb1c14004b294654d33746f210'}
+  - {seq: 1, role: markers, filename: assets/KR6j0536_001.markers.yaml, hash: 'sha256:7abc3c8e4c0c0388f1bc336be0ccada0a1938d25ff559d18b1c2592da728f513'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 北斗七星念誦儀軌
   type: juan
   level: 1
-hash: sha256:bd4fc82f3ead756b696833d1eb0f70ee7473edffcf76c95bc3fd20e37739c669
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f79deb3f8ef6758ec56f2d991e037f82f2100b6582b8ab5d78acdedff17cf811
