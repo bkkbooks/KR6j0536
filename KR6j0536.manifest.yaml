@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0536/v1
 canonical_location: https://kanripo.org/bkk/KR6j0536/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 北斗七星念誦儀軌
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0536_000.yaml, hash: 'sha256:72f9819a0070b5cafe474fae3dce759361aef8f16b965c215a2e858943309701'}
-  - {seq: 1, filename: KR6j0536_001.yaml, hash: 'sha256:795d35895c04c7a6ab1dba4a9648b3edfa80e07ce3e0829e808fbff4c609f0af'}
+  - {seq: 1, filename: KR6j0536_001.yaml, hash: 'sha256:ba1f60be8a2688de6747d3bfcf45ab2b545a52ebff19042ec2f4d9a5b34a02aa'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0536_000.markers.yaml, hash: 'sha256:0bfff38ec95c112250ac0a57565870ed95ba5ecb1c14004b294654d33746f210'}
-  - {seq: 1, role: markers, filename: assets/KR6j0536_001.markers.yaml, hash: 'sha256:7abc3c8e4c0c0388f1bc336be0ccada0a1938d25ff559d18b1c2592da728f513'}
+  - {seq: 1, role: markers, filename: assets/KR6j0536_001.markers.yaml, hash: 'sha256:2fda3598e02db4471d8ab3c6dc6797c0952d04bfda1abb62053c821e1800258a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 北斗七星念誦儀軌
   type: juan
   level: 1
-hash: sha256:f79deb3f8ef6758ec56f2d991e037f82f2100b6582b8ab5d78acdedff17cf811
+hash: sha256:fb112c3ea58c424ca1bcbb771c33e295523a86aa308366087ab1639a4ea8c8cb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
